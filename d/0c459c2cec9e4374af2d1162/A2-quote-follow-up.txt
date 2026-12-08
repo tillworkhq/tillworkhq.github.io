@@ -1,0 +1,137 @@
+
+Quote Follow-Up Sequence
+
+5 messages over 14 days to follow up every quote.
+
+Many quotes aren't lost to a cheaper competitor. They're lost because nobody followed up. The customer got busy, forgot, or had one small question they never asked.
+
+This pack gives you a simple schedule, the exact texts and emails to send, a rule for big quotes, and a tracking sheet so no quote slips through.
+
+How it works
+
+| Contact | When | How | Goal |
+|---|---|---|---|
+| 1 | Day 0 (when you send the quote) | Text + email | Make sure they got it and know what happens next |
+| 2 | Day 2 | Text | Answer questions while the job is still fresh |
+| 3 | Day 5 | Email | Remove the most common reason people hesitate |
+| 4 | Day 9 | Text | Give a real reason to decide (schedule, not pressure) |
+| 5 | Day 14 | Text or email | Close the loop politely |
+
+Stop the sequence as soon as the customer replies, books or says no. Every message below is written to be sent by you or your office, by hand or from a saved template.
+
+Before you start
+
+1. Fill in the brackets once ([Name], [Business], [job], [link] and the rest) and save each message as a template in your phone, email or quoting software.
+2. Open the tracking sheet (quote-tracker.csv) in Google Sheets (File → Import) or Excel. Then save it as a Google Sheet or an Excel workbook (.xlsx), not as CSV, or the formulas are lost. Add each quote the day you send it, and the sheet works out the follow-up dates for you.
+3. Set a 10-minute slot each morning to check the "Next contact due" column and send whatever is due.
+4. Only text people who asked you for the quote. If someone asks you to stop, stop. If software sends the texts for you, include "Reply STOP to opt out".
+
+The high-value quote rule
+
+Set your own threshold. A common starting point is [$5,000] or 3× your average job, whichever is lower. For any quote at or above it:
+
+- Contact 2 is a phone call from the owner, not a text. Ask: "Did the quote make sense? Is there anything you'd change?"
+- Offer a site walk-through or a call before Contact 3 if the job is complex.
+- Never discount by text. If price is the issue, talk it through on the phone: change the scope, phase the work or explain the options.
+- Write down the outcome in the tracker either way. Big quotes teach you the most about pricing.
+
+---
+
+Contact 1: Day 0, when you send the quote
+
+Text
+Hi [Customer name], it's [Name] from [Business]. I've just emailed your quote for the [job]. Have a look when you get a minute, and text me here with any questions.
+
+Email
+Subject: Your quote for [job] from [Business]
+
+Hi [Customer name],
+
+Thanks for having us out. Your quote for [job] is [attached / at this link: link].
+
+What's included:
+- [Main item 1]
+- [Main item 2]
+- [Warranty or guarantee, if any]
+
+Next step: if it looks good, reply to this email or call [phone] and we'll get you on the schedule. We currently have openings from [date].
+
+Any questions at all, just ask.
+
+[Name]
+[Business] · [phone]
+
+Contact 2: Day 2
+
+Text
+Hi [Customer name], [Name] from [Business]. Did the quote for the [job] come through OK? Happy to answer any questions or walk you through it on a quick call.
+
+Contact 3: Day 5
+
+Email
+Subject: A few common questions about your [job]
+
+Hi [Customer name],
+
+People often ask us a few things before they go ahead with a [job], so here are the quick answers:
+
+- How long will it take? [Typical duration].
+- Do I need to be home? [Your answer].
+- What if something else comes up once you start? We'll stop and talk to you before doing any extra work. Nothing is added without your OK.
+- How do I pay? [Payment terms, deposit, accepted methods].
+
+If anything in the quote doesn't fit your budget or plans, tell me. There's often another way to do the job.
+
+[Name]
+[Business] · [phone]
+
+Contact 4: Day 9
+
+Text (use only if it's true)
+Hi [Customer name], it's [Name] at [Business]. I'm putting together the schedule for [week/month]. If you'd like your [job] done then, let me know by [day] and I'll hold a spot for you.
+
+Text (if your schedule is open)
+Hi [Customer name], [Name] from [Business] here. Just checking in on the [job] quote. Is it still something you're planning, or has anything changed?
+
+Contact 5: Day 14
+
+Text or email
+Hi [Customer name], it's [Name] from [Business]. I haven't heard back about the [job], so I'll close this quote for now. If you'd like to go ahead later, just reply and I'll update the price and dates for you. Thanks for considering us.
+
+This last message often gets a reply. "Closing the quote" tells the customer you respect their time, and it's an easy moment for them to say yes, no or "not yet".
+
+---
+
+When they reply
+
+| They say | You say |
+|---|---|
+| "Yes, let's do it" | Thank them, confirm the date, send the deposit or booking details the same day. |
+| "It's more than I expected" | Ask which part matters most to them. Offer options (scope, materials, phasing) on a call. Don't cut the price by text. |
+| "We got another quote" | Ask what's different about it. If it's the same scope, explain what's in yours. If it isn't, say so kindly. |
+| "Not right now" | Ask when to check back, set Status to Later, put the date in the "Check back on" column, and stop the sequence. |
+| "No thanks" | Thank them and ask one question: "Mind if I ask what made the difference?" Record the answer. |
+
+Using the tracking sheet
+
+quote-tracker.csv has one row per quote:
+
+- Fill in: Customer, Job, Quote amount, Date sent.
+- The sheet calculates: each contact date (Day 2, 5, 9 and 14), and whether the quote is above your high-value threshold.
+- Each morning: look for today's date in the contact columns and send those messages.
+- When it ends: set Status to Won, Lost or Later, and add a short reason. After 20–30 quotes, the reasons show you what to fix.
+
+Set your high-value threshold in the Threshold cell at the top of the sheet. The sheet has formulas in 50 rows. To add more, copy the last row down.
+
+---
+
+Quick checklist
+
+- ☐ Filled in every bracket and saved the 5 messages as templates
+- ☐ Set my high-value threshold
+- ☐ Added this week's open quotes to the tracker
+- ☐ Booked a 10-minute daily follow-up slot
+
+*Tillwork · Get the busywork off your counter · tillworkhq.github.io*
+*For your own business use. Please don't resell or share this file.*
+*Created with AI assistance and reviewed by a person.*

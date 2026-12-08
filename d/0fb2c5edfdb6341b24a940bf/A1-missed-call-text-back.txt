@@ -1,0 +1,119 @@
+
+Missed-Call Text-Back Script Pack
+
+20 ready-to-send texts for when you can't pick up.
+
+You miss calls because you're on a ladder, under a sink or driving between jobs. The caller doesn't know that. All they know is nobody answered, and the next business on their list might.
+
+A short text sent within a few minutes keeps that caller talking to you. This pack gives you 20 texts written for trades and home-service businesses, so you never have to make one up in a hurry.
+
+How to use this pack
+
+1. Pick 4–6 texts that fit how you work. Most businesses need one "on a job", one "after hours", one "emergency" and one "existing customer" text.
+2. Fill in the brackets once. Replace [Name], [Business], [time] and the rest with your own details. Read each one out loud. If it doesn't sound like you, change the words.
+3. Save them where you can send them in two taps (see "Setting up quick sends" below).
+4. Send the text as soon as you see the missed call, even if you can't call back for hours. A fast short reply beats a slow perfect one.
+5. Keep your promises. Only give a callback time you will actually hit.
+
+Setting up quick sends
+
+- iPhone: Settings → General → Keyboard → Text Replacement. Add a shortcut such as ;job that expands into the full text.
+- Android (Gboard): Settings → Languages & input → Gboard → Dictionary → Personal dictionary. Add the text with a shortcut. Other keyboards have a similar "shortcuts" or "text replacement" setting.
+- Business texting apps and phone systems: most have "saved replies", "quick replies" or "templates". Many can also send a text automatically after a missed call. If you switch that on, use the after-hours or on-a-job text and keep it short.
+
+Rules that keep you out of trouble
+
+- Reply only to people who contacted you. Texting someone back about the call they just made is a reply. Adding them to promotions later is marketing, and that needs their permission.
+- If software sends the text for you, add "Reply STOP to opt out" to automatic texts and follow your provider's registration rules for business texting.
+- No prices by text unless you have a fixed published price. Quote after you know the job.
+- Emergencies come first. If someone describes gas, sparks, flooding or no heat in freezing weather, use the emergency texts and call back as soon as it's safe to.
+
+---
+
+On a job (texts 1–4)
+
+1. The standard
+Hi, this is [Name] from [Business]. Sorry I missed your call, I'm on a job right now. What do you need help with, and what day suits you? I'll call you back by [time] today.
+
+2. Short and fast (for when you only have a second)
+[Name] at [Business] here. On a job, will call you back by [time]. What's the job?
+
+3. Ask for a photo
+Hi, it's [Name] from [Business]. Sorry I missed you, I'm with a customer. If you can text me a photo of the problem and your address, I can give you a better idea of timing when I call back at [time].
+
+4. Book without a call
+Hi, this is [Name] at [Business]. I'm on a job and can't talk right now. If you'd rather not wait for a callback, you can book a time here: [booking link]. Or reply with what you need and I'll get back to you by [time].
+
+After hours (texts 5–8)
+
+5. Evening
+Hi, you've reached [Business]. We're closed for the evening and back at [opening time] tomorrow. Reply with what you need and your address, and we'll call you first thing.
+
+6. Weekend
+Thanks for calling [Business]. We're closed for the weekend and back on [day] at [opening time]. Reply with a short description of the job and we'll get you on the schedule.
+
+7. After hours, with an emergency line
+Hi, [Business] is closed right now. If this is an emergency, call [emergency number] to reach our on-call tech. For anything else, reply here and we'll call you at [opening time].
+
+8. Holiday
+Thanks for calling [Business]. We're closed for [holiday] and back on [date]. Reply with what you need and we'll be in touch when we reopen. For emergencies, call [emergency number].
+
+Emergency (texts 9–11)
+
+9. Urgent callback
+Hi, this is [Name] from [Business]. I saw your missed call. If this is urgent, reply URGENT with your address and I'll call you back as soon as I can safely stop.
+
+10. Safety first (use when you can't respond fast)
+[Business] here, sorry I missed you. If you smell gas, see sparks or smoke, or have water near outlets or wiring, leave the area and call 911 or your utility's emergency line first. Then reply with your address and we'll call you back.
+
+11. Can't take it on
+Hi, it's [Name] from [Business]. If this is an emergency, I'm sorry, we can't get to it today. Please don't wait on us. Call another local [trade] company now so you're not left without help.
+
+Existing customers (texts 12–14)
+
+12. Known customer
+Hi [Customer name], it's [Name] from [Business]. Sorry I missed your call. Is this about the [job/address] or something new? I'll call you back by [time].
+
+13. Job in progress
+Hi [Customer name], [Name] here. Sorry I missed you, I'm finishing up another job. If it's about your [job], we're still on for [day/time]. Reply if anything has changed.
+
+14. Warranty or callback issue
+Hi [Customer name], it's [Name] from [Business]. Sorry I missed your call. If something isn't right with the work we did, reply with a quick description or a photo and I'll get back to you by [time] today.
+
+Trade-specific (texts 15–18)
+
+15. Plumbing
+Hi, this is [Name] from [Business]. Sorry I missed your call, I'm on a job. If water is leaking, turn off the shutoff valve under the fixture or the main water valve if you can, and stay away from any outlets or wiring near the water. Reply with what's going on and your address, and I'll call you back by [time].
+
+16. HVAC
+Hi, it's [Name] at [Business]. Sorry I missed you, I'm on a service call. Is your system not heating, not cooling, or making a noise? Reply with the problem and your address, and I'll call you back by [time].
+
+17. Electrical
+Hi, this is [Name] from [Business]. Sorry I missed your call. If there's smoke or fire, get everyone out and call 911. If an outlet or switch is sparking or hot, turn off its breaker only if the panel is dry and easy to reach. Otherwise, reply with what you need and I'll call you back by [time].
+
+18. Remodeling
+Hi, it's [Name] from [Business]. Thanks for calling about a project. I'm on site right now. What are you thinking of doing, and roughly when would you like to start? I'll call you back by [time] to set up a visit.
+
+Follow-ups (texts 19–20)
+
+19. No reply after your first text (send once, 3–4 hours later)
+Hi, [Name] from [Business] again. Just checking whether you still need help with what you called about earlier. I have an opening [day/time] if that works.
+
+20. Close the loop (send once, the next day)
+Hi, it's [Name] at [Business]. I didn't want to leave you hanging after your call yesterday. If you still need a hand, reply here any time. If it's taken care of, no problem, and thanks for thinking of us.
+
+Two follow-ups is the limit. After that, stop texting.
+
+---
+
+Quick checklist
+
+- ☐ Picked my 4–6 texts and filled in every bracket
+- ☐ Read each one out loud and fixed anything that doesn't sound like me
+- ☐ Saved them as shortcuts or saved replies
+- ☐ Set a callback time I can actually keep
+- ☐ Turned on the missed-call auto-text, if my phone system has one (optional)
+
+*Tillwork · Get the busywork off your counter · tillworkhq.github.io*
+*For your own business use. Please don't resell or share this file.*
+*Created with AI assistance and reviewed by a person.*
