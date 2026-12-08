@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get 5 Hours Back This Week | Tillwork</title>
+<meta name="description" content="A free 5-day email course for trades and home-service owners: find your busywork, hand off one task, and count the hours you get back.">
+<style>
+  :root { --bg:#f7f5f0; --surface:#ffffff; --text:#1d1c19; --muted:#66635b; --line:#e2ded4; --accent:#1f6f4a; --accent-text:#ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151412; --surface:#1e1d1a; --text:#efece4; --muted:#a29e94; --line:#33312c; --accent:#5cc28f; --accent-text:#0e1f16; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:48px 16px 64px; }
+  .brand { font-weight:700; letter-spacing:.02em; color:var(--accent); }
+  h1 { font-size:clamp(30px,6vw,42px); line-height:1.12; margin:18px 0 12px; letter-spacing:-.02em; }
+  .lede { color:var(--muted); font-size:19px; margin:0 0 28px; }
+  form { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px; display:grid; gap:12px; }
+  label { font-size:14px; font-weight:600; }
+  input[type=email], input[type=text] { width:100%; font:inherit; padding:12px 14px; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--text); }
+  button { font:inherit; font-weight:600; padding:13px 16px; border:0; border-radius:8px; background:var(--accent); color:var(--accent-text); cursor:pointer; }
+  button:disabled { opacity:.55; cursor:not-allowed; }
+  .fine { font-size:13px; color:var(--muted); margin:0; }
+  .setup { font-size:13px; padding:10px 12px; border-radius:8px; background:#fbefdc; color:#7a4600; }
+  ol { padding-left:22px; } li { margin:8px 0; }
+  h2 { font-size:20px; margin:40px 0 8px; }
+  footer { margin-top:48px; font-size:13px; color:var(--muted); border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">Tillwork</div>
+  <h1>Get 5 hours back this week.</h1>
+  <p class="lede">A free 5-day email course for trades and home-service owners who answer the phone, write the quotes and chase the invoices themselves. One short lesson a day, one task off your plate by day five.</p>
+
+  <!-- KIT_FORM_ACTION: replace with the form action URL from Kit (Grow → Landing Pages & Forms → your form → Embed → HTML), then remove the data-unconfigured attribute. -->
+  <form id="signup" action="KIT_FORM_ACTION" method="post" data-unconfigured>
+    <div>
+      <label for="first_name">First name</label>
+      <input id="first_name" name="fields[first_name]" type="text" autocomplete="given-name">
+    </div>
+    <div>
+      <label for="email">Email</label>
+      <input id="email" name="email_address" type="email" required autocomplete="email">
+    </div>
+    <button type="submit">Send me Day 1</button>
+    <p class="fine">You'll get the 5 lessons, then the weekly <em>Off the Counter</em> newsletter with one ready-to-use playbook. Unsubscribe anytime with one click. We never sell or share your email.</p>
+    <p class="setup" id="setup-note" hidden>Signups open in a few days. Check back soon.</p>
+  </form>
+
+  <h2>What you'll do</h2>
+  <ol>
+    <li><strong>Day 1:</strong> find where your week actually goes (a 10-minute list).</li>
+    <li><strong>Day 2:</strong> pick the one task to hand off first, using a simple score.</li>
+    <li><strong>Day 3:</strong> write it down once, on a one-page playbook.</li>
+    <li><strong>Day 4:</strong> hand it off and keep the final say.</li>
+    <li><strong>Day 5:</strong> count the minutes you got back and pick the next task.</li>
+  </ol>
+
+  <footer>
+    Tillwork<br>
+    Course materials are created with AI assistance and reviewed by a person.
+  </footer>
+</main>
+<script>
+  // Until the Kit URL is pasted in, block submits so test signups don't go nowhere.
+  const form = document.getElementById("signup");
+  if (form.hasAttribute("data-unconfigured")) {
+    form.querySelector("button").disabled = true;
+    document.getElementById("setup-note").hidden = false;
+  }
+</script>
+</body>
+</html>
